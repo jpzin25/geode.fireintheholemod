@@ -1,0 +1,22 @@
+{
+	"geode": "4.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "firedev.fire-in-the-hole",
+	"name": "Fire in the Hole",
+	"version": "v1.0.0",
+	"developer": "jpzindopagodin",
+	"description": "Adds a clickable \"Fire in the hole!\" button above the daily chest with a counter that goes up by 1 on every click.",
+	"settings": {
+		"play-sound": {
+			"type": "bool",
+			"name": "Play explosion sound",
+			"description": "Play an explosion sound every time you click <cr>Fire in the hole!</c>.",
+			"default": true
+		}
+	}
+}
